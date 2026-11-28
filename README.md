@@ -127,8 +127,7 @@ The Code node returns `{ valid, reason, cleanedData, raw }`, which drives the re
 
 ## Files
 
-- `lead-capture-workflow.json` - the n8n workflow (no credentials included)
-- `README.md` - this file
+- `Lead-Capture-Technical-Report.pdf` - technical report (architecture, problems and solutions, test results, limitations)
 
 ## Tech stack
 
